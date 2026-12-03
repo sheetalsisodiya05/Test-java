@@ -5,7 +5,7 @@ public class Hello {
         String name = "Java";
         System.out.println("Hello, " + name + "!");
 
-        for (int i = 1; i <= 10; i++) {
+        for (int i = 1; i <= 5; i++) {
             System.out.println("Number: " + i);
         }
     }
